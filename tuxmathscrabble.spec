@@ -25,7 +25,7 @@ his own pieces as well as performing various animated antics.
 
 %prep
 %setup -q -n %{name}-%{version}
-%patch0 -p0
+%patch 0 -p0
 
 %build
 
